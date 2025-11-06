@@ -1,0 +1,5 @@
+Kvantu superpozīcija ir pamatprincips, kas nodrošina kvantdatoru pārākumu. Šī īpašība ļauj kvantdatoram veikt daudzus aprēķinus vienlaicīgi, nevis secīgi kā klasiskajiem datoriem. Teorētiski tas nozīmē eksponenciālu aprēķinu ātruma pieaugumu konkrētiem uzdevumiem.
+
+Kvantu sasaiste ir vēl viena unikāla parādība kvantfizikā. Sasaistīti kubiti ietekmē viens otru neatkarīgi no attāluma starp tiem. Šī īpašība ļauj izveidot sarežģītas kvantu sistēmas ar ļoti lielām aprēķinu iespējām un nodrošina pamatu kvantu komunikācijas protokoliem.
+
+Kvantu kļūdu korekcija ir kritiska problēma šo sistēmu izstrādē. Kubiti ir ārkārtīgi jutīgi pret ārējiem traucējumiem un dekohēriju, kas izraisa informācijas zudumu. Zinātnieki izstrādā sofistikētus algoritmus un fiziskās metodes, lai aizsargātu kvantu informāciju no kļūdām.
